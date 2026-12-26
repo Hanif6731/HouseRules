@@ -24,7 +24,7 @@
   </ItemGroup>
 
   <ItemGroup Label="Analyzers the package depends on; pinned per HouseRules major">
-    <PackageVersion Include="Roslynator.Formatting.Analyzers" Version="5.0.1" />
+    <PackageVersion Include="Roslynator.Formatting.Analyzers" Version="5.1.0" />
     <PackageVersion Include="Microsoft.CodeAnalysis.BannedApiAnalyzers" Version="5.6.0" />
   </ItemGroup>
 
